@@ -412,8 +412,8 @@ P2G0,OPENING(S) AT ONE END OR BOTH ENDS,53,8.5,42GP
 42H6,Thermal Insulated,40,8.5,42HR
 44H5,Thermal Insulated,40,9,42HR
 44H6,Thermal Insulated,40,9,42HR
-45H5,Thermal Insulated,45,9.5,42HR
-45H6,Thermal Insulated,45,9.5,42HR
+45H5,Thermal Insulated,40,9.5,42HR
+45H6,Thermal Insulated,40,9.5,42HR
 L2H5,Thermal Insulated,45,8.5,42HR
 L2H6,Thermal Insulated,45,8.5,42HR
 L5H5,Thermal Insulated,45,9.5,42HR
@@ -622,7 +622,7 @@ L5H6,Thermal Insulated,45,9.5,42HR
 45G1,High Cube,40,9.5,45GP
 45G2,Standard Dry,40,9.5,45GP
 45G3,Standard Dry,40,9.5,45GP
-45G4,Unrecognized container type,0,0,45GP
+45G4,Unrecognized container type,40,0,45GP
 9200,Standard Dry,45,8.5,45GP
 9400,Standard Dry,45,9.5,45GP
 4400,Standard Dry,40,9,45GP
@@ -635,20 +635,20 @@ L5H6,Thermal Insulated,45,9.5,42HR
 4511,Standard Dry,40,9.5,45GP
 4514,HIGH CUBE,40,9.5,45GP
 45GP,Standard Dry,40,9.5,45GP
-45R0,Thermal Refrigerated/Heated,45,9.5,45RT
+45R0,Thermal Refrigerated/Heated,40,9.5,45RT
 45R1,Reefer High Cube,40,9.5,45RT
-45R2,Thermal Refrigerated/Heated,45,9.5,45RT
-45R3,Thermal Refrigerated/Heated,45,9.5,45RT
+45R2,Thermal Refrigerated/Heated,40,9.5,45RT
+45R3,Thermal Refrigerated/Heated,40,9.5,45RT
 45R9,Thermal Refrigerated,40,9.5,45RT
 45RC,Thermal Refrigerated/Heated,40,9.5,45RT
-45RE,Thermal Refrigerated,45,9.5,45RT
-45RS,Thermal Refrigerated/Heated,45,9.5,45RT
+45RE,Thermal Refrigerated,40,9.5,45RT
+45RS,Thermal Refrigerated/Heated,40,9.5,45RT
 4530,Thermal Refrigerated,40,8.5,45RT
 4531,Thermal Refrigerated,40,8.5,45RT
 4532,Thermal Refrigerated/Heated,40,8.5,45RT
 4533,Thermal Refrigerated/Heated,40,8.5,45RT
-45H2,Thermal Refrigerated/Heated,45,9.5,45RT
-45RT,Thermal Refrigerated/Heated,45,9.5,45RT
+45H2,Thermal Refrigerated/Heated,40,9.5,45RT
+45RT,Thermal Refrigerated/Heated,40,9.5,45RT
 4534,HIGHCUBE INTEGRATED REEFER,40,9.5,45RT
 45U6,High Cube Hard Top,40,9.5,45UP
 45UP,High Cube Hard Top,40,9.5,45UP
@@ -690,10 +690,10 @@ L5R2,Thermal Refrigerated/Heated,45,9.5,L5RT
 L5R3,Thermal Refrigerated/Heated,45,9.5,L5RT
 L5RE,Thermal Refrigerated,45,9.5,L5RT
 L5RS,Thermal Refrigerated/Heated,45,9.5,L5RT
-45H0,Thermal Refrigerated/Heated,45,9.5,L5RT
-45H1,Thermal Refrigerated/Heated,45,9.5,L5RT
-45HI,Thermal Refrigerated/Heated,45,9.5,L5RT
-45HR,Thermal Refrigerated/Heated,45,9.5,L5RT
+45H0,Thermal Refrigerated/Heated,40,9.5,L5RT
+45H1,Thermal Refrigerated/Heated,40,9.5,L5RT
+45HI,Thermal Refrigerated/Heated,40,9.5,L5RT
+45HR,Thermal Refrigerated/Heated,40,9.5,L5RT
 9532,Thermal Refrigerated/Heated,45,9.5,L5RT
 L2H0,Thermal Refrigerated/Heated,45,8.5,L5RT
 L2H1,Thermal Refrigerated/Heated,45,8.5,L5RT

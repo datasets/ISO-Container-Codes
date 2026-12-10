@@ -8,7 +8,7 @@ Column definitions and types are in `datapackage.json`.
 
 ## Data
 
-The data is compiled by hand. There is no script that updates it. It was put together between December 2015 and February 2020, and the last change to the data files was in February 2020, so new or changed codes since then are not included.
+The data is compiled by hand. There is no script that updates it. It was put together between December 2015 and February 2020, with a narrowly scoped length correction in December 2026. New or changed codes since the original compilation are not included.
 
 There are two files. Both use Windows line endings (CRLF).
 
@@ -24,29 +24,33 @@ There are two files. Both use Windows line endings (CRLF).
 
 `data/iso-container-groups.csv` has 28 rows with 2 columns, `code` (unique) and `description`, for example `20 BULK CONTAINER`.
 
+### Length correction (December 2026)
+
+[BIC's size-code table][bic] assigns length code character `4` to 40 feet (12,192 mm). We corrected the length field to `40` for `45H5`, `45H6`, `45R0`, `45R2`, `45R3`, `45RE`, `45RS`, `45H2`, `45RT`, `45H0`, `45H1`, `45HI` and `45HR` (previously `45`), plus `45G4` (previously `0`). The first character encodes length; the second character `5` does not mean 45 feet. This changes only the length field and does not establish that the remaining type and group mappings are correct. See [the correction evidence](docs/length-correction.md).
+
 ### Known limitations
 
-These are in the data as committed and have not been changed:
+These remain in the data:
 
 * `code` is not unique: `42HR` appears in two rows, once with group `42HR` ("Insulated (Conair)") and once with group `42RT`.
 * 45 codes start with a letter (for example `L5G0`, `M2G0`) and 3 have a letter second (`4CG0`, `4CG1`, `4CGP`).
 * The group codes `42TN` (33 rows) and `L5RT` (29 rows) are used in `iso-container-codes.csv` but are not in `iso-container-groups.csv`. The groups file instead has `42TD` and `L5R1`, which no row uses as a group.
-* Where a code starts with `4`, the length column is normally `40`. 13 rows say `45` (for example `45R0`, `45H2`) and `45G4` says `0`. Other rows have an odd length for their code (`3399` has length 23, `2650` has length 0, `12TR` has length 42).
+* Other rows retain unexplained lengths (`3399` has length 23, `2650` has length 0, `12TR` has length 42). The December 2026 correction addresses only codes starting with `4`.
 * The description of group `22BU` ends with a tab character.
 * The data is not complete or checked against the current standard. It was made before ISO 6346:2022 was published.
-* Where each row comes from is not recorded (see Data sources).
+* The original provenance of each row is not recorded (see Data sources); the December 2026 length correction is sourced separately.
 * The codes are text, as `datapackage.json` says. Some are made only of digits (for example `3399`). With pandas, read them as text: `pd.read_csv("data/iso-container-codes.csv", dtype=str)`.
 
 ## Data sources
 
-There is no script and no record of how the rows were made. This is what we could establish.
+There is no script and no record of how the original rows were made. The December 2026 length correction follows BIC Table 1; other original fields retain the provenance limitations below. This is what we could establish.
 
 * [Container Container][cc], a shipping container sales company (now Parsons Containers). The group list in `iso-container-groups.csv` matches the table on this page for most groups, with a length number added at the front of each description. Most of the rows in `iso-container-codes.csv` are not on this page, and the page has no length or height. Licence: unclear (see [License](#license)).
 * [Wikipedia, "ISO 6346"][wp] has a table of size and type codes with the same codes as the Container Container table. We could not establish whether any rows were taken from it. Licence: [CC BY-SA 4.0][ccbysa], if rows were taken (see [License](#license)).
 * [shippingcontainers24.com][sc24] has the same list. The original page is gone; the link is to an Internet Archive copy. We could not establish whether it was used. Licence: unclear (we found no terms).
 * [ISO 6346:2022][iso], the standard (paid; the ISO site refuses scripts, so this link could not be checked automatically). The [BIC (Bureau International des Containers) page on size and type codes][bic] explains the structure of the codes. The size and type code list is part of the standard. We could not establish whether rows here come from it. Licence: unclear (ISO says reproduction needs its written permission).
 
-Changes made to the source data: not recorded. The Container Container table has no length or height columns, and the group descriptions here have a length number added at the front. We could not tell where the length and height values come from, or how the other rows were made.
+Original changes made to the source data: not recorded. The December 2026 length corrections are documented above. The Container Container table has no length or height columns, and the group descriptions here have a length number added at the front. We could not tell where the length and height values come from, or how the other rows were made.
 
 Not endorsed by, or affiliated with, Container Container, Parsons Containers, Wikipedia, ISO or BIC.
 
@@ -59,7 +63,7 @@ Not endorsed by, or affiliated with, Container Container, Parsons Containers, Wi
 
 ## Preparation
 
-The data is edited by hand in the two CSV files. There is no script and no GitHub workflow that changes them. Keep the CRLF line endings and the column order when editing, and update `datapackage.json` if columns change.
+The data is edited by hand in the two CSV files. There is no script or GitHub workflow that updates them automatically. A check-on-push workflow runs the length regression and CSV/schema validation. Keep the CRLF line endings and the column order when editing, and update `datapackage.json` if columns change.
 
 ## License
 
