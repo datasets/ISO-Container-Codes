@@ -63,6 +63,8 @@ Not endorsed by, or affiliated with, Container Container, Parsons Containers, Wi
 
 ## Preparation
 
+This is a frozen snapshot dated 10 December 2026 of the manually compiled data, including the documented length correction. There is no automatic data refresh.
+
 The data is edited by hand in the two CSV files. There is no script or GitHub workflow that updates them automatically. A check-on-push workflow runs the length regression and CSV/schema validation. Keep the CRLF line endings and the column order when editing, and update `datapackage.json` if columns change.
 
 ## License

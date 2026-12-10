@@ -99,5 +99,10 @@
     "global-country-region-reference-data",
     "logistics",
     "worldwide-postal-code-database"
-  ]
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-10"
+  },
+  "status": "structured"
 }
