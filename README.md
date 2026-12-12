@@ -2,7 +2,7 @@
 
 # ISO 6346 Container Type Codes
 
-Coded list of ISO 6346 shipping containers, used in international trade and electronic shipping messages: the size and type codes (for example `22G1`) and the groups they belong to.
+Refrigerated containers have 151 type codes, second only to general-purpose boxes with 189. Coded list of ISO 6346 shipping containers, used in international trade and electronic shipping messages: the size and type codes (for example `22G1`) and the groups they belong to.
 
 Column definitions and types are in `datapackage.json`.
 
