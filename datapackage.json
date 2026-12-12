@@ -8,7 +8,7 @@
       "title": "Open Data Commons Public Domain Dedication and License v1.0. Applies only to the maintainers' own work. The licence of the data from the sources is not established; see the README."
     }
   ],
-  "description": "Refrigerated containers have 151 type codes, second only to general-purpose boxes with 189. The 716 ISO 6346 size and type codes used in shipping messages, such as 22G1 for a standard 20-foot box, with each code's length, height and group; compiled by hand and last revised in 2020.",
+  "description": "Refrigerated containers have 151 type codes, second only to general-purpose boxes with 189. The 716 ISO 6346 size and type codes used in shipping messages, such as 22G1 for a standard 20-foot box, with each code's length, height and group; compiled by hand between 2015 and 2020.",
   "version": "1.0.0",
   "sources": [
     {
