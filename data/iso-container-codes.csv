@@ -23,7 +23,7 @@ code,description,length,height,group
 22G1,Standard Dry,20,8.5,22GP
 22G2,Standard Dry,20,8.5,22GP
 22G3,Standard Dry,20,8.5,22GP
-22V3,Standard Dry,20,8.5,22GP
+22V3,Closed Vented,20,8.5,22VH
 2300,Standard Dry,20,8.5,22GP
 2301,Standard Dry,20,8.5,22GP
 2302,Standard Dry,20,8.5,22GP
@@ -259,7 +259,7 @@ B2G1,PASSIVE VENTS AT UPPER PART OF CARGO SPACE,24,8.5,22GP
 22U3,Open Top,20,8.5,22UT
 22U4,Open Top,20,8.5,22UT
 22U5,Open Top,20,8.5,22UT
-22U6,Standard Dry,20,8.5,22UT
+22U6,Hard Top,20,8.5,22UP
 2650,Open Top,0,4.25,22UT
 2750,Open Top,20,4.25,22UT
 2770,Tank,20,4.25,22UT
@@ -575,7 +575,7 @@ L5H6,Thermal Insulated,45,9.5,42HR
 42U3,Open Top,40,8.5,42UT
 42U4,Open Top,40,8.5,42UT
 42U5,Open Top,40,8.5,42UT
-42U6,Standard Dry,40,8.5,42UT
+42U6,Hard Top,40,8.5,42UP
 4350,Open Top,40,8.5,42UT
 4351,Open Top,40,8.5,42UT
 4650,Open Top,40,4.25,42UT
@@ -599,7 +599,7 @@ L5H6,Thermal Insulated,45,9.5,42HR
 4251,Open Top,40,8.5,42UT
 4252,Open Top,40,8.5,42UT
 4253,Open Top,40,8.5,42UT
-42P6,Open Top,40,8.5,42UT
+42P6,Flat Rack Space Saver,40,8.5,42PF
 42U0,Open Top,40,8.5,42UT
 42UT,Open Top,40,8.5,42UT
 4551,OPEN TOP HIGHCUBE,40,9.5,42UT

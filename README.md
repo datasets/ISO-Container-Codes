@@ -2,7 +2,7 @@
 
 # ISO 6346 Container Type Codes
 
-Refrigerated containers have 151 type codes, second only to general-purpose boxes with 189. Coded list of ISO 6346 shipping containers, used in international trade and electronic shipping messages: the size and type codes (for example `22G1`) and the groups they belong to.
+Refrigerated containers have 151 type codes, second only to general-purpose boxes with 188. Coded list of ISO 6346 shipping containers, used in international trade and electronic shipping messages: the size and type codes (for example `22G1`) and the groups they belong to.
 
 Column definitions and types are in `datapackage.json`.
 
@@ -28,10 +28,15 @@ There are two files. Both use Windows line endings (CRLF).
 
 [BIC's size-code table][bic] assigns length code character `4` to 40 feet (12,192 mm). We corrected the length field to `40` for `45H5`, `45H6`, `45R0`, `45R2`, `45R3`, `45RE`, `45RS`, `45H2`, `45RT`, `45H0`, `45H1`, `45HI` and `45HR` (previously `45`), plus `45G4` (previously `0`). The first character encodes length; the second character `5` does not mean 45 feet. This changes only the length field and does not establish that the remaining type and group mappings are correct. See [the correction evidence](docs/length-correction.md).
 
+### Type corrections (December 2026)
+
+Four codes had the wrong type and now follow the [ISO 6346 list on Wikipedia][wp]: `22U6` and `42U6` are hard-top containers (listed as standard dry), `22V3` is ventilated (standard dry) and `42P6` is a space-saver flat rack (open top). About 20 codes on that list, such as `42H0` and `45U1`, are missing here.
+
 ### Known limitations
 
 These remain in the data:
 
+* According to [Wikipedia][wp], in the 2022 edition of ISO 6346 a first character of `5` means 45 feet and replaces `L`. The codes here use the older `L`.
 * `code` is not unique: `42HR` appears in two rows, once with group `42HR` ("Insulated (Conair)") and once with group `42RT`.
 * 45 codes start with a letter (for example `L5G0`, `M2G0`) and 3 have a letter second (`4CG0`, `4CG1`, `4CGP`).
 * The group codes `42TN` (33 rows) and `L5RT` (29 rows) are used in `iso-container-codes.csv` but are not in `iso-container-groups.csv`. The groups file instead has `42TD` and `L5R1`, which no row uses as a group.
