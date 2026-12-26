@@ -18,8 +18,8 @@ There are two files. Both use Windows line endings (CRLF).
 |---|---|
 | `code` | The 4-character ISO 6346 size and type code, for example `22G1`. The first character is the length, the second is the width and height (coded), and the last two describe the type. Not every code starts with two digits (see the limitations). `code` is not unique |
 | `description` | The container type in words, for example `Dry Bulk` |
-| `length` | External length in feet. `0` means none is given |
-| `height` | External height in feet, for example `8.5` or `9.5`. `0` means none is given |
+| `length` | External length in feet. Empty where none is given (2 rows: `8888` Uncontainerised and `2650`) |
+| `height` | External height in feet, for example `8.5` or `9.5`. Empty where none is given (10 rows) |
 | `group` | The code of the group the container belongs to. These are the codes in `data/iso-container-groups.csv`, and they are the codes used in electronic shipping messages |
 
 `data/iso-container-groups.csv` has 28 rows with 2 columns, `code` (unique) and `description`, for example `20 BULK CONTAINER`.
@@ -39,7 +39,7 @@ These remain in the data:
 * According to [Wikipedia][wp], in the 2022 edition of ISO 6346 a first character of `5` means 45 feet and replaces `L`. The codes here use the older `L`.
 * `code` is not unique: `42HR` appears in two rows, once with group `42HR` ("Insulated (Conair)") and once with group `42RT`.
 * 45 codes start with a letter (for example `L5G0`, `M2G0`) and 3 have a letter second (`4CG0`, `4CG1`, `4CGP`).
-* Other rows retain unexplained lengths (`3399` has length 23, `2650` has length 0, `12TR` has length 42). The December 2026 length correction addresses only codes starting with `4`.
+* Other rows retain unexplained lengths (`3399` has length 23, `2650` has no length, `12TR` has length 42). The December 2026 length correction addresses only codes starting with `4`.
 * The description of group `22BU` ends with a tab character.
 * The data is not complete or checked against the current standard. It was made before ISO 6346:2022 was published.
 * The original provenance of each row is not recorded (see Data sources); the December 2026 length correction is sourced separately.
