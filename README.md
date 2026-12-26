@@ -8,7 +8,7 @@ Column definitions and types are in `datapackage.json`.
 
 ## Data
 
-The data is compiled by hand. There is no script that updates it. It was put together between December 2015 and February 2020, with a narrowly scoped length correction in December 2026. New or changed codes since the original compilation are not included.
+The data is compiled by hand. There is no script that updates it. It was put together between December 2015 and February 2020, with corrections to some lengths and four types in December 2026. New or changed codes since the original compilation are not included.
 
 There are two files. Both use Windows line endings (CRLF).
 
@@ -39,8 +39,7 @@ These remain in the data:
 * According to [Wikipedia][wp], in the 2022 edition of ISO 6346 a first character of `5` means 45 feet and replaces `L`. The codes here use the older `L`.
 * `code` is not unique: `42HR` appears in two rows, once with group `42HR` ("Insulated (Conair)") and once with group `42RT`.
 * 45 codes start with a letter (for example `L5G0`, `M2G0`) and 3 have a letter second (`4CG0`, `4CG1`, `4CGP`).
-* The group codes `42TN` (33 rows) and `L5RT` (29 rows) are used in `iso-container-codes.csv` but are not in `iso-container-groups.csv`. The groups file instead has `42TD` and `L5R1`, which no row uses as a group.
-* Other rows retain unexplained lengths (`3399` has length 23, `2650` has length 0, `12TR` has length 42). The December 2026 correction addresses only codes starting with `4`.
+* Other rows retain unexplained lengths (`3399` has length 23, `2650` has length 0, `12TR` has length 42). The December 2026 length correction addresses only codes starting with `4`.
 * The description of group `22BU` ends with a tab character.
 * The data is not complete or checked against the current standard. It was made before ISO 6346:2022 was published.
 * The original provenance of each row is not recorded (see Data sources); the December 2026 length correction is sourced separately.
@@ -68,7 +67,7 @@ Not endorsed by, or affiliated with, Container Container, Parsons Containers, Wi
 
 ## Preparation
 
-This is a frozen snapshot dated 10 December 2026 of the manually compiled data, including the documented length correction. There is no automatic data refresh.
+This is a frozen snapshot dated 10 December 2026 of the manually compiled data, including the length and type corrections above. There is no automatic data refresh.
 
 The data is edited by hand in the two CSV files. There is no script or GitHub workflow that updates them automatically. A check-on-push workflow runs the length regression and CSV/schema validation. Keep the CRLF line endings and the column order when editing, and update `datapackage.json` if columns change.
 
