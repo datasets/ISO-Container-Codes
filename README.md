@@ -8,7 +8,7 @@ Column definitions and types are in `datapackage.json`.
 
 ## Data
 
-The data is compiled by hand. There is no script that updates it. It was put together between December 2015 and February 2020, with corrections to some lengths and four types in December 2026. New or changed codes since the original compilation are not included.
+The data is compiled by hand. There is no script that updates it. It was put together between December 2015 and February 2020, with corrections to some lengths, three heights and four types in December 2026. New or changed codes since the original compilation are not included.
 
 There are two files. Both use Windows line endings (CRLF).
 
@@ -28,6 +28,10 @@ There are two files. Both use Windows line endings (CRLF).
 
 [BIC's size-code table][bic] assigns length code character `4` to 40 feet (12,192 mm). We corrected the length field to `40` for `45H5`, `45H6`, `45R0`, `45R2`, `45R3`, `45RE`, `45RS`, `45H2`, `45RT`, `45H0`, `45H1`, `45HI` and `45HR` (previously `45`), plus `45G4` (previously `0`). The first character encodes length; the second character `5` does not mean 45 feet. This changes only the length field and does not establish that the remaining type and group mappings are correct. See [the correction evidence](docs/length-correction.md).
 
+### Height corrections (December 2026)
+
+[BIC's size-code table][bic] assigns second character `5` to a height of 9 feet 6 inches (2,896 mm). `25G0`, `L5G0` and `L5G1` had 9 feet and now have `9.5`.
+
 ### Type corrections (December 2026)
 
 Four codes had the wrong type and now follow the [ISO 6346 list on Wikipedia][wp]: `22U6` and `42U6` are hard-top containers (listed as standard dry), `22V3` is ventilated (standard dry) and `42P6` is a space-saver flat rack (open top). About 20 codes on that list, such as `42H0` and `45U1`, are missing here.
@@ -40,6 +44,7 @@ These remain in the data:
 * `code` is not unique: `42HR` appears in two rows, once with group `42HR` ("Insulated (Conair)") and once with group `42RT`.
 * 45 codes start with a letter (for example `L5G0`, `M2G0`) and 3 have a letter second (`4CG0`, `4CG1`, `4CGP`).
 * Other rows retain unexplained lengths (`3399` has length 23, `2650` has no length, `12TR` has length 42). The December 2026 length correction addresses only codes starting with `4`.
+* 16 all-digit codes with second character `5`, such as `4500`, have a height of 8.5 or 9 feet, where [BIC's table][bic] gives 9.5; three with second character `4` (`2410`, `4410`, `9400`) have 9.5, where it gives 9. We have not found the source of these heights, so they are unchanged.
 * The description of group `22BU` ends with a tab character.
 * The data is not complete or checked against the current standard. It was made before ISO 6346:2022 was published.
 * The original provenance of each row is not recorded (see Data sources); the December 2026 length correction is sourced separately.
@@ -67,7 +72,7 @@ Not endorsed by, or affiliated with, Container Container, Parsons Containers, Wi
 
 ## Preparation
 
-This is a frozen snapshot dated 10 December 2026 of the manually compiled data, including the length and type corrections above. There is no automatic data refresh.
+This is a frozen snapshot dated 10 December 2026 of the manually compiled data, including the length, height and type corrections above. There is no automatic data refresh.
 
 The data is edited by hand in the two CSV files. There is no script or GitHub workflow that updates them automatically. A check-on-push workflow runs the length regression and CSV/schema validation. Keep the CRLF line endings and the column order when editing, and update `datapackage.json` if columns change.
 

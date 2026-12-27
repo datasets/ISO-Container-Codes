@@ -36,7 +36,7 @@ code,description,length,height,group
 24G3,Standard Dry,20,9,22GP
 24GP,Standard Dry,20,9,22GP
 2500,Standard Dry,20,8.5,22GP
-25G0,Standard Dry High Cube,20,9,22GP
+25G0,Standard Dry High Cube,20,9.5,22GP
 2600,Standard Dry,20,4.25,22GP
 26G0,Standard Dry,20,9.5,22GP
 26G1,Standard Dry,20,9.5,22GP
@@ -671,7 +671,7 @@ L5H6,Thermal Insulated,45,9.5,42HR
 49PL,Platform,40,4,49PL
 9500,Standard Dry,45,9.5,L5GP
 9510,Standard Dry,45,9.5,L5GP
-L5G1,45 High Cube,45,9,L5GP
+L5G1,45 High Cube,45,9.5,L5GP
 L5G2,Standard Dry,45,9.5,L5GP
 L5G3,Standard Dry,45,9.5,L5GP
 L5G9,Standard Dry,45,9.5,L5GP
@@ -683,7 +683,7 @@ L2G2,Standard Dry,45,8.5,L5GP
 L2G3,Standard Dry,45,8.5,L5GP
 L2G9,Standard Dry,45,8.5,L5GP
 L2GP,Standard Dry,45,8.5,L5GP
-L5G0,Standard Dry,45,9,L5GP
+L5G0,Standard Dry,45,9.5,L5GP
 L5GP,Standard Dry,45,9.5,L5GP
 L5R1,45 Reefer High Cube,45,9.5,L5RT
 L5R2,Thermal Refrigerated/Heated,45,9.5,L5RT
