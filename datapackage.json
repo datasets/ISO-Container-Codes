@@ -1,6 +1,6 @@
 {
   "name": "iso-container-codes",
-  "title": "Shipping Container Type Codes (ISO 6346)",
+  "title": "Container ISO codes: the ISO 6346 size and type code list",
   "licenses": [
     {
       "name": "ODC-PDDL-1.0",
@@ -8,7 +8,7 @@
       "title": "Open Data Commons Public Domain Dedication and License v1.0. Applies only to the maintainers' own work. The licence of the data from the sources is not established; see the README."
     }
   ],
-  "description": "Refrigerated containers have 151 type codes, second only to general-purpose boxes with 188. The 716 ISO 6346 size and type codes used in shipping messages, such as 22G1 for a standard 20-foot box, with each code's length, height and group; compiled by hand between 2015 and 2020.",
+  "description": "What the code on a shipping container means. 22G1 is a standard 20-foot box, 42G1 a 40-foot one, 45G1 a 40-foot high cube and 22R1 a 20-foot refrigerated container. A list of 716 ISO 6346 size and type codes, with length, height and group, compiled by hand up to 2020.",
   "version": "1.0.0",
   "sources": [
     {

@@ -2,9 +2,23 @@
 
 # ISO 6346 Container Type Codes
 
-Refrigerated containers have 151 type codes, second only to general-purpose boxes with 188. Coded list of ISO 6346 shipping containers, used in international trade and electronic shipping messages: the size and type codes (for example `22G1`) and the groups they belong to.
+Shipping containers carry a four-character ISO 6346 code for its size and type: 22G1 is a standard 20-foot box and 45G1 a 40-foot high cube. This is a list of 716 of these codes, with the length, height and group of each, as used in international trade and electronic shipping messages. Refrigerated containers alone have 151.
 
 Column definitions and types are in `datapackage.json`.
+
+## Common container codes
+
+| Code | Container | Length | Height |
+|---|---|---|---|
+| 22G1 | Standard box | 20 ft | 8.5 ft |
+| 42G1 | Standard box | 40 ft | 8.5 ft |
+| 45G1 | High cube | 40 ft | 9.5 ft |
+| L5G1 | High cube | 45 ft | 9.5 ft |
+| 22R1 | Refrigerated | 20 ft | 8.5 ft |
+| 45R1 | Refrigerated high cube | 40 ft | 9.5 ft |
+| 22U1 | Open top | 20 ft | 8.5 ft |
+| 22P1 | Flat rack | 20 ft | 8.5 ft |
+| 22T1 | Tank | 20 ft | 8.5 ft |
 
 ## Data
 
